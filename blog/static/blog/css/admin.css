@@ -1,0 +1,18 @@
+/* Custom Admin Adjustments */
+.ck-editor__editable_inline {
+    min-height: 500px !important;
+}
+
+#content-main {
+    max-width: 100% !important;
+}
+
+.module {
+    max-width: 100% !important;
+}
+
+@media (max-width: 768px) {
+    .field-content .ck-editor {
+        width: 100% !important;
+    }
+}

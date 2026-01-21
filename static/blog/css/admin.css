@@ -1,0 +1,107 @@
+/* Modernizing Django Admin */
+:root {
+    --primary-color: #2563eb;
+    --sidebar-bg: #1e293b;
+    --header-bg: #ffffff;
+}
+
+#header {
+    background: #1e293b !important;
+    color: #fff !important;
+    padding: 15px 40px !important;
+}
+
+#branding h1 {
+    color: #fff !important;
+    font-weight: 800 !important;
+    letter-spacing: 1px !important;
+    font-size: 20px !important;
+}
+
+#content-main {
+    padding: 20px 40px !important;
+}
+
+.module {
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03) !important;
+    border: 1px solid #f1f5f9 !important;
+}
+
+.module h2, .module caption {
+    background: #f8fafc !important;
+    color: #475569 !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+div.breadcrumbs {
+    background: #f1f5f9 !important;
+    padding: 10px 40px !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+    color: #64748b !important;
+}
+
+#user-tools {
+    font-weight: 500 !important;
+    color: #cbd5e1 !important;
+}
+
+#user-tools a {
+    color: #fff !important;
+    border-bottom: 1px solid rgba(255,255,255,0.2) !important;
+}
+
+.button, input[type=submit], input[type=button], .submit-row input, a.button {
+    background: #2563eb !important;
+    border-radius: 8px !important;
+    padding: 10px 20px !important;
+    font-weight: 600 !important;
+    transition: all 0.2s !important;
+    border: none !important;
+}
+
+.button:hover, input[type=submit]:hover {
+    background: #1d4ed8 !important;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2) !important;
+}
+
+.button.default, input[type=submit].default, .submit-row input.default {
+    background: #2563eb !important;
+}
+
+/* Table Enhancements */
+#changelist table thead th {
+    background: #f1f5f9 !important;
+    color: #475569 !important;
+    font-size: 13px !important;
+    padding: 12px 10px !important;
+}
+
+#changelist table tbody tr:hover {
+    background: #f8fafc !important;
+}
+
+/* Success/Error tags */
+li.success {
+    background-color: #f0fdf4 !important;
+    color: #166534 !important;
+    border-left: 5px solid #22c55e !important;
+    border-radius: 4px !important;
+}
+
+/* Fieldset Improvements */
+fieldset.module {
+    margin-bottom: 30px !important;
+}
+
+.field-box {
+    margin-bottom: 15px !important;
+}
+
+label {
+    font-weight: 600 !important;
+    color: #334155 !important;
+}
